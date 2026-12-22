@@ -1,36 +1,52 @@
 ---
 title: ""
-pagetitle: "Ben Zaranko"
+pagetitle: "Ben Zaranko | Economist and Economics Editor at The Observer"
 title-block-banner: false
+listing:
+  id: latest
+  contents: data/articles.yml
+  template: _templates/article-list.ejs
+  sort: "date desc"
+  max-items: 5
+  exclude:
+    hidden: true
+  date-format: "MMMM YYYY"
+include-in-header:
+  - _includes/person-schema.html
 ---
+
 ::: {.home-grid}
 
-::: {.home-title}
-# Ben Zaranko
-:::
-
 ::: {.home-photo}
-![](assets/Obstack2.png){.home-headshot}
+![](assets/ben-zaranko.jpg){.home-headshot fig-alt="Ben Zaranko"}
 :::
 
 ::: {.home-bio}
-I'm an economist and journalist based in London. I'm currently Economics Editor at [The Observer](https://observer.co.uk/contributor/ben-zaranko){target="_blank"}, Britain's oldest Sunday newspaper. 
+# Ben Zaranko
 
-Previously, I spent nine years at the [Institute for Fiscal Studies](https://ifs.org.uk/){target="_blank"} (IFS), where I led the Institute's work on fiscal policy and the public finances. 
+[Economist and journalist · Economics Editor, *The Observer*]{.home-tagline}
 
-I hold undergraduate and masters degrees in economics from the University of Oxford and University College London, respectively. You can find links to some of my favourite Observer columns and pieces of IFS research via the tabs at the top of the page. 
+I'm an economist and journalist based in London. I'm currently Economics Editor at [*The Observer*](https://observer.co.uk/contributor/ben-zaranko){target="_blank"}, Britain's oldest Sunday newspaper.
 
-*Sign up for my [newsletter](https://observer.co.uk/newsletters){target="_blank"}!*
+Previously, I spent nine years at the [Institute for Fiscal Studies](https://ifs.org.uk/){target="_blank"} (IFS), where I led the Institute's work on fiscal policy and the public finances.
+
+I hold undergraduate and master's degrees in economics from the University of Oxford and University College London.
+
+::: {.cta-row}
+[Speaking & broadcast](speaking.qmd){.btn .btn-primary}
+[Get my newsletter]({{< var newsletter-url >}}){.btn .btn-outline-secondary target="_blank"}
 :::
 
 ::: {.home-contact}
-Email: [ben.zaranko@observer.co.uk](mailto:ben.zaranko@observer.co.uk)  
-
-X/Twitter: [@BenZaranko](https://x.com/BenZaranko){target="_blank"}  
-
-Bluesky: [@benzaranko.bsky.social](https://bsky.app/profile/benzaranko.bsky.social){target="_blank"}
-
-Instagram: [@ben.zaranko.econ](https://www.instagram.com/ben.zaranko.econ/){target="_blank"}  
+**Contact:** [{{< var email >}}](mailto:{{< var email >}})
+:::
 :::
 
 :::
+
+## Latest writing
+
+::: {#latest}
+:::
+
+[All writing →](writing.qmd){.more-link}

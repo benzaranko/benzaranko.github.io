@@ -1,0 +1,49 @@
+---
+title: "Writing"
+description: "Columns and analysis by Ben Zaranko, Economics Editor at The Observer."
+aliases:
+  - media.html
+listing:
+  - id: favourites
+    contents: data/articles.yml
+    template: _templates/article-list.ejs
+    include:
+      favourite: true
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+  - id: observer
+    contents: data/articles.yml
+    template: _templates/article-list.ejs
+    template-params:
+      group-by-year: true
+    include:
+      outlet: "The Observer"
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+  - id: other
+    contents: data/articles.yml
+    template: _templates/article-list.ejs
+    exclude:
+      outlet: "The Observer"
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+---
+
+I'm Economics Editor at *The Observer*. My pieces there are behind a paywall; the [full list is on the Observer website](https://observer.co.uk/contributor/ben-zaranko){target="_blank"}.
+
+{{< include _newsletter.qmd >}}
+
+## Favourites
+
+::: {#favourites}
+:::
+
+## *The Observer*
+
+::: {#observer}
+:::
+
+## Elsewhere
+
+::: {#other}
+:::

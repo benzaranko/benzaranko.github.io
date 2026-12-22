@@ -1,34 +1,57 @@
 project:
-  type:  website
-  output-dir:  _site
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!_*.qmd"
+  resources:
+    - assets/headshot.jpg
 
 website:
   title: "Ben Zaranko"
   site-url: https://benzaranko.com
   description: "Ben Zaranko is an economist and journalist. He is Economics Editor at The Observer, having previously spent nine years at the Institute for Fiscal Studies."
+  favicon: assets/favicon.png
+  image: assets/ben-zaranko-social.jpg
+  open-graph: true
+  twitter-card:
+    creator: "@BenZaranko"
+    card-style: summary
   navbar:
     right:
-      - text: IFS highlights
-        href: ifs-highlights.qmd
-      - text: Observer and other media
-        href: media.qmd
-
+      - text: Writing
+        href: writing.qmd
+      - text: Speaking & broadcast
+        href: speaking.qmd
+      - text: Research
+        href: research.qmd
     tools:
-      - icon: twitter
+      - icon: twitter-x
         href: https://x.com/BenZaranko
+        aria-label: X / Twitter
       - icon: bluesky
-        href: https://bsky.app/profile/benzaranko.bsky.social 
+        href: https://bsky.app/profile/benzaranko.bsky.social
+        aria-label: Bluesky
       - icon: instagram
-        href: https://www.instagram.com/ben.zaranko.econ/  
+        href: https://www.instagram.com/ben.zaranko.econ/
+        aria-label: Instagram
       - icon: linkedin
         href: https://www.linkedin.com/in/ben-zaranko-1b1427102/
-      - icon: google
-        href: https://scholar.google.com/citations?user=JalUHmkAAAAJ&hl=en 
+        aria-label: LinkedIn
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=JalUHmkAAAAJ&hl=en
+        aria-label: Google Scholar
   page-footer:
     left: "© Ben Zaranko"
+    right: "[Speaking enquiries](speaking.qmd) · [Newsletter](https://observer.co.uk/newsletters)"
 
 format:
   html:
     theme: cosmo
     toc: false
     css: styles.css
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">

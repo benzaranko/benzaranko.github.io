@@ -1,0 +1,46 @@
+name: Find new articles
+
+# Every Monday morning (and on demand from the Actions tab), look for new
+# pieces on the Observer author page. If there are any, open a pull request
+# adding them to data/articles.yml. Nothing goes live until you merge it.
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Look for new pieces
+        run: python3 scripts/articles.py discover
+
+      - name: Open a pull request for review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: new-articles
+          delete-branch: true
+          commit-message: "Add new articles"
+          title: "New articles to review"
+          body: |
+            The weekly check found new pieces on the Observer author page.
+
+            Before merging, look over `data/articles.yml`:
+            - set `hidden: true` on anything you don't want listed (e.g. short news stories),
+            - set `favourite: true` on anything you want featured,
+            - fix any title or date that looks wrong.
+
+            Merging publishes the site. If you close this without merging, the same pieces
+            will be suggested again next week: to drop one for good, mark it `hidden: true` and merge.
+          add-paths: data/articles.yml

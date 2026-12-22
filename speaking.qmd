@@ -1,0 +1,57 @@
+---
+title: "Speaking & broadcast"
+description: "Book Ben Zaranko, economist and Economics Editor at The Observer, as a speaker, panellist, chair or broadcast commentator."
+---
+
+::: {.lead}
+I'm an economist and journalist who explains the UK economy and public finances to people who aren't economists. I speak at conferences, events and private briefings, chair panels, and I've made more than 200 broadcast and podcast appearances.
+:::
+
+::: {.cta-row}
+[Speaking enquiries](mailto:{{< var email >}}?subject=Speaking%20enquiry){.btn .btn-primary}
+[Download bio & photo](#bio-and-photo){.btn .btn-outline-secondary}
+:::
+
+## What I talk about
+
+- **Budgets, tax and the public finances**: what the Chancellor can and can't do, fiscal rules, the national debt, and how to reform the UK's fiscal framework.
+- **The UK economy**: growth, productivity, investment, interest rates and the cost of living.
+- **AI and the world of work**: what AI means for jobs, young people entering the labour market and the managers of tomorrow.
+- **Public services**: productivity in the NHS and wider public sector, health and social care funding.
+- **Communicating economics**: why economists need to be better storytellers, and how to do it.
+
+## Formats
+
+Keynotes and talks · panel discussions · chairing and moderating · conference presentations · briefings for businesses, investors and policy audiences · TV, radio and podcast commentary.
+
+## Watch
+
+Presenting the IFS proposal for "fiscal traffic lights" at the Royal Society, followed by a panel with Rupert Harrison, Victoria Clarke and Chris Giles, chaired by Gus O'Donnell:
+
+{{< video https://www.youtube.com/watch?v=l_quJWjDc1E >}}
+
+## Selected appearances
+
+- **BBC Radio 4, *More or Less***: with Tim Harford on [NHS productivity after the pandemic](https://t.co/Id2HNpMIQz){target="_blank"}, [Baumol's cost disease](https://www.bbc.co.uk/programmes/p0jr54c5){target="_blank"}, [more recent NHS productivity data](https://www.bbc.co.uk/sounds/play/m002phn1){target="_blank"}, and [public sector net financial liabilities](https://www.bbc.co.uk/programmes/p0jwdkrk){target="_blank"}.
+- **IFS *Zooms In* podcast**: discussing fiscal traffic lights with Helen Miller ([video](https://www.youtube.com/watch?v=XmeGpSaQ9YA){target="_blank"}, [audio](https://open.spotify.com/episode/5VZFnCE23YE5tG5FXIKUCX){target="_blank"}).
+- **Podcast with former Chancellor Jeremy Hunt** on the role of the OBR ([listen](https://open.spotify.com/episode/1tEs4Z41AUlYUmfQzbxaII){target="_blank"}).
+- **IFS podcast series *How to fix the tax system***, with Helen Miller and Stuart Adam: [income tax](https://ifs.org.uk/articles/how-fix-income-tax){target="_blank"}, [wealth taxes](https://ifs.org.uk/articles/how-fix-wealth-taxes){target="_blank"}, [property taxes](https://ifs.org.uk/articles/how-fix-property-taxes){target="_blank"} and [VAT](https://ifs.org.uk/articles/how-fix-vat){target="_blank"}.
+- **Winner, 2022 Harding Prize for Trustworthy Communication**, with George Stoye and Max Warner, for the [IFS NHS waiting lists calculator](https://ifs.org.uk/calculators/what-could-happen-nhs-waiting-lists-england){target="_blank"}.
+
+## Bio and photo {#bio-and-photo}
+
+Organisers are welcome to use the following bios and photo.
+
+**Short bio**
+
+> Ben Zaranko is Economics Editor at The Observer. He previously spent nine years at the Institute for Fiscal Studies, where he led its work on fiscal policy and the public finances.
+
+**Longer bio**
+
+> Ben Zaranko is an economist and journalist, and Economics Editor at The Observer. Before joining The Observer he spent nine years at the Institute for Fiscal Studies, where he led the Institute's work on fiscal policy and the public finances, was an editor of the IFS Green Budget, and published widely on public spending, productivity, and health and social care, including in the *Journal of Health Economics* and *BMJ Quality & Safety*. He holds degrees in economics from the University of Oxford and University College London.
+
+**Photo:** [download a high-resolution headshot](assets/headshot.jpg){download="Ben-Zaranko-headshot.jpg"} (JPG, 3200 × 4000).
+
+## Get in touch
+
+Email [{{< var email >}}](mailto:{{< var email >}}?subject=Speaking%20enquiry) with the date, the format, the audience and where the event is.

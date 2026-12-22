@@ -1,0 +1,334 @@
+# Every piece of writing listed on the site. Newest first.
+#
+# Fields:
+#   title      headline (plain text; <em>..</em> allowed for italics)
+#   path       link to the piece
+#   date       YYYY-MM-DD (pieces added before Dec 2026 use the 1st of the month)
+#   outlet     e.g. "The Observer", "The Times"
+#   favourite  true = also shown in "Favourites" on the Writing page
+#   hidden     true = keep the record but don't show it (e.g. short news stories);
+#              the weekly checker won't suggest it again
+#   note       optional short aside shown after the date (HTML allowed)
+#
+# To add pieces from the terminal instead of typing them out:
+#   python3 scripts/articles.py add <url> [<url> ...]
+
+- title: "Managers could boost UK productivity by 8%. They just need to boss it like the US"
+  path: https://observer.co.uk/news/capital/article/managers-could-boost-uk-productivity-by-8-they-just-need-to-boss-it-like-the-us
+  date: 2026-12-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Britain’s investment ‘boom’ has a serious maths problem"
+  path: https://observer.co.uk/news/business/article/britains-investment-boom-has-a-serious-maths-problem
+  date: 2026-12-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Who pays the price when Meta’s Muse goes shopping?"
+  path: https://observer.co.uk/news/technology/article/who-pays-the-price-when-metas-muse-goes-shopping
+  date: 2026-11-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Workers are changing jobs less often, and it spells economic trouble"
+  path: https://observer.co.uk/news/business/article/workers-are-changing-jobs-less-frequently-and-it-spells-economic-trouble
+  date: 2026-11-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Now everyone’s cover letter is AI-honed, employers are digging deeper"
+  path: https://observer.co.uk/news/business/article/now-everyones-cover-letter-is-ai-honed-employers-are-digging-deeper
+  date: 2026-11-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "The economics of serendipity make the case for office working"
+  path: https://observer.co.uk/news/business/article/the-economics-of-serendipity-make-the-case-for-office-working
+  date: 2026-11-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Young ‘outsiders’ need direct help to land their first jobs"
+  path: https://observer.co.uk/news/business/article/young-outsiders-need-direct-help-to-land-their-first-jobs
+  date: 2026-11-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "From Babylonian oil lamps to LEDs: modern statistics can’t keep up"
+  path: https://observer.co.uk/news/business/article/from-babylonian-oil-lamps-to-leds-modern-statistics-cant-keep-up
+  date: 2026-11-01
+  outlet: "The Observer"
+  favourite: true
+
+- title: "Healey’s warm-up budget will leave radical reformers cold"
+  path: https://observer.co.uk/news/national/article/healeys-warm-up-budget-will-leave-radical-reformers-cold
+  date: 2026-10-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "If I were chancellor: a fantasy, radical, reforming budget"
+  path: https://observer.co.uk/news/national/article/if-i-were-chancellor-a-fantasy-radical-reforming-budget-for-wednesday
+  date: 2026-10-01
+  outlet: "The Observer"
+  favourite: true
+
+- title: "Ten reasons to be cheerful about Britain’s economy"
+  path: https://observer.co.uk/news/national/article/ten-reasons-to-be-cheerful-about-britains-economy
+  date: 2026-10-01
+  outlet: "The Observer"
+  favourite: true
+
+- title: "For first-time buyers, 6% mortgages are the new 12%"
+  path: https://observer.co.uk/news/business/article/for-first-time-buyers-6-mortgages-are-the-new-12
+  date: 2026-10-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "British gilts aren’t the problem. It’s French OATs that are sowing worry"
+  path: https://observer.co.uk/news/capital/article/british-gilts-arent-the-problem-its-french-bonds-that-are-sowing-worry
+  date: 2026-10-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "It’s not enough for Labour’s cost of living policies to be well-designed – they need to be noticed"
+  path: https://observer.co.uk/news/politics/article/its-not-enough-for-labours-cost-of-living-policies-to-be-well-designed-they-need-to-be-noticed
+  date: 2026-09-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Don’t lose your head: the AI revolution versus the French revolution"
+  path: https://observer.co.uk/news/business/article/dont-lose-your-head-the-ai-revolution-versus-the-french-revolution
+  date: 2026-09-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Chinese brands powering into Britain are driving a carmaking crisis"
+  path: https://observer.co.uk/news/business/article/chinese-brands-powering-into-britain-are-driving-a-carmaking-crisis
+  date: 2026-09-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "AI is not just stealing jobs from the young, it’s also taking from the managers of tomorrow"
+  path: https://observer.co.uk/news/national/article/ai-is-not-just-stealing-jobs-from-the-young-its-also-taking-from-the-managers-of-tomorrow
+  date: 2026-09-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "‘Project tram’ v ‘Project pothole’: why the government is changing how it values the future"
+  path: https://observer.co.uk/news/politics/article/project-tram-v-project-pothole-why-the-government-is-changing-how-it-values-the-future
+  date: 2026-09-01
+  outlet: "The Observer"
+  favourite: true
+
+- title: "What a tungsten mine in Devon tells us about these economic times"
+  path: https://observer.co.uk/news/business/article/what-a-tungsten-mine-in-devon-tells-us-about-these-economic-times
+  date: 2026-09-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Why students are choosing payslips over passion"
+  path: https://observer.co.uk/news/national/article/why-students-are-choosing-payslips-over-passion
+  date: 2026-08-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Reality check for Trumponomics as world’s biggest economy is exposed"
+  path: https://observer.co.uk/news/international/article/reality-check-for-trumponomics-as-worlds-biggest-economy-is-exposed
+  date: 2026-08-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Remember: immigrants create jobs as well as take them"
+  path: https://observer.co.uk/news/national/article/remember-immigrants-create-jobs-as-well-as-take-them
+  date: 2026-08-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "What do universities and house builders have in common? Neither can cut headline prices"
+  path: https://observer.co.uk/news/business/article/what-do-universities-and-house-builders-have-in-common-neither-can-cut-headline-prices
+  date: 2026-08-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Why economists need to be better storytellers"
+  path: https://observer.co.uk/news/opinion-and-ideas/article/why-economists-need-to-be-better-storytellers
+  date: 2026-08-01
+  outlet: "The Observer"
+  favourite: true
+
+- title: "Delivering a national care service is easier said than done"
+  path: https://observer.co.uk/news/national/article/delivering-a-national-care-service-is-easier-said-than-done
+  date: 2026-08-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Social care in numbers: Burnham has a gargantuan task ahead of him"
+  path: https://observer.co.uk/news/national/article/social-care-in-numbers-burnham-has-a-gargantuan-task-ahead-of-him
+  date: 2026-08-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Why don't Gen Z buy rounds in the pub?"
+  path: https://observer.co.uk/news/business/article/why-dont-gen-z-buy-rounds-in-the-pub
+  date: 2026-07-01
+  outlet: "The Observer"
+  favourite: true
+
+- title: "Taking policy tips from Peep Show’s Jeremy is no recipe for success"
+  path: https://observer.co.uk/news/politics/article/taking-policy-tips-from-peep-shows-jeremy-is-no-recipe-for-success
+  date: 2026-07-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Active support or tough love? Whatever you call it, it could be the answer to the youth Neets crisis"
+  path: https://observer.co.uk/news/business/article/youth-neets-crisis-education-employment-training-sunderland
+  date: 2026-07-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "How do the economists rate Reeves’s time at No 11?"
+  path: https://observer.co.uk/news/politics/article/how-do-the-economists-rate-reevess-time-at-no-11
+  date: 2026-07-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "The case for raising tax on older people"
+  path: https://observer.co.uk/news/business/article/the-case-for-raising-taxes-on-older-people
+  date: 2026-07-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "‘Buying British’ could be smart politics but poor economics"
+  path: https://observer.co.uk/news/business/article/buying-british-could-be-smart-politics-but-poor-economics
+  date: 2026-07-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Here’s how Andy Burnham’s devolution revolution could drive growth"
+  path: https://observer.co.uk/news/business/article/heres-how-andy-burnhams-devolution-revolution-could-drive-growth
+  date: 2026-07-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Mopping up the Thames Water mess will be an early test for Andy Burnham"
+  path: https://observer.co.uk/news/business/article/mopping-up-the-thames-water-mess-will-be-an-early-test-for-burnham
+  date: 2026-06-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "War bonds are back on the agenda, but history urges caution"
+  path: https://observer.co.uk/news/columnists/article/war-bonds-are-back-on-the-agenda-but-history-urges-caution
+  date: 2026-06-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "A review of <em>How To Win A Trade War</em>, by Soumaya Keynes and Chad Bown"
+  path: https://observer.co.uk/culture/books/article/a-survival-guide-for-the-age-of-trade-warfare
+  date: 2026-06-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "What’s the future for jobs? AI won’t replace messy roles or the human touch"
+  path: https://observer.co.uk/news/business/article/future-jobs-ai-wont-replace-messy-roles-or-the-human-touch
+  date: 2026-06-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Downsizing isn’t yet in Richard’s interest. That needs to change"
+  path: https://observer.co.uk/news/business/article/downsizing-isnt-yet-in-richards-interest-that-needs-to-change
+  date: 2026-06-01
+  outlet: "The Observer"
+  favourite: true
+  note: "Richard being someone who Retired In a Comfortable House And Refuses to Downsize"
+
+- title: "Broadband and mobile bills are soaring in the UK – depending on who you talk to"
+  path: https://observer.co.uk/news/business/article/broadband-and-mobile-bills-are-soaring-in-the-uk-depending-on-who-you-talk-to
+  date: 2026-05-01
+  outlet: "The Observer"
+  favourite: false
+  note: "inspired by a <a href='https://x.com/BenZaranko/status/2060637675023982904' target='_blank' rel='noopener'>bonkers chart</a>"
+
+- title: "Why Labour is making labour more costly"
+  path: https://observer.co.uk/news/business/article/why-labour-is-making-labour-more-costly
+  date: 2026-05-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "The battle for the future of Labour’s economic vision has begun"
+  path: https://observer.co.uk/news/politics/article/the-battle-for-the-future-of-labours-economic-vision-has-begun
+  date: 2026-05-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Serenity, courage and wisdom: the government's path to economic growth"
+  path: https://observer.co.uk/news/capital/article/the-alcoholics-anonymous-prayer-that-could-make-britain-richer
+  date: 2026-05-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Why we should mind the UK’s rising wealth gap"
+  path: https://observer.co.uk/news/capital/article/why-we-should-mind-the-uks-rising-wealth-gap
+  date: 2026-05-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Hedge funds have bet big on our bonds, and it’s a gamble that could cost us dear"
+  path: https://observer.co.uk/news/business/article/ben-zaranko-hedge-funds-have-bet-big-on-our-bonds-and-its-a-gamble-that-could-cost-us-dear
+  date: 2026-04-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "A profile of Kevin Warsh"
+  path: https://observer.co.uk/news/profile/article/kevin-warsh-banker-tipped-for-most-important-role-in-global-finance
+  date: 2026-04-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "The great UK unemployment debate"
+  path: https://observer.co.uk/news/national/article/the-great-uk-unemployment-debate
+  date: 2026-03-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "Fiscal rules aren’t working. We need a new traffic-light system to show the way"
+  path: https://observer.co.uk/news/business/article/fiscal-rules-arent-working-we-need-a-new-traffic-light-system-to-show-the-way
+  date: 2026-02-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "UK risks shooting itself in the foot on defence"
+  path: https://observer.co.uk/news/national/article/uk-risks-shooting-itself-in-the-foot-on-defence
+  date: 2026-01-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "In Britain’s ‘hedgehog economy’, growth is wild, spiky – and fragile"
+  path: https://observer.co.uk/news/business/article/in-britains-hedgehog-economy-growth-is-wild-spiky-and-fragile
+  date: 2025-10-01
+  outlet: "The Observer"
+  favourite: true
+
+- title: "Remember, remember Liz Truss this November"
+  path: https://observer.co.uk/news/politics/article/what-reeves-must-remember-this-november-about-liz-trusss-mini-budget
+  date: 2025-09-01
+  outlet: "The Observer"
+  favourite: false
+
+- title: "We should be wary of a fiscal technocracy"
+  path: https://www.thetimes.com/article/we-should-be-wary-of-a-fiscal-technocracy-3bqdwd5rr
+  date: 2024-05-01
+  outlet: "The Times"
+  favourite: false
+
+- title: "As the state gets bigger, taxes will rise. It’s time to be honest about that"
+  path: https://www.prospectmagazine.co.uk/ideas/economics/61116/as-the-state-gets-bigger-taxes-will-rise.-its-time-to-be-honest-about-that
+  date: 2023-04-01
+  outlet: "Prospect Magazine"
+  favourite: false
+
+- title: "Defence cuts effectively paid for UK welfare state for 60 years – but that looks impossible after Ukraine"
+  path: https://theconversation.com/defence-cuts-effectively-paid-for-uk-welfare-state-for-60-years-but-that-looks-impossible-after-ukraine-178680
+  date: 2022-03-01
+  outlet: "The Conversation"
+  favourite: false

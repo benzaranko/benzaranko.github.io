@@ -1,0 +1,3 @@
+::: {.newsletter-box}
+**Get my newsletter.** Sign up on the [Observer newsletters page]({{< var newsletter-url >}}){target="_blank"} and tick *{{< var newsletter-name >}}*.
+:::

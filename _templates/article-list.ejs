@@ -1,0 +1,24 @@
+```{=html}
+<%
+// Plain list of articles. Set `group-by-year: true` in the listing's
+// template-params to add a year heading whenever the year changes.
+const byYear = (typeof templateParams !== "undefined" && templateParams && templateParams["group-by-year"]);
+let lastYear = null;
+%>
+<div class="article-list">
+<% for (const item of items) {
+     if (item.hidden === true) continue;
+     const year = item.date ? String(item.date).slice(-4) : "";
+     if (byYear && year !== lastYear) {
+       if (lastYear !== null) { %></ul><% } %>
+<h3 class="article-year"><%- year %></h3><ul>
+<%     lastYear = year;
+     } else if (lastYear === null) { lastYear = year; %><ul><% } %>
+<li <%= metadataAttrs(item) %>>
+  <a href="<%= item.path %>" target="_blank" rel="noopener" class="article-title"><%= item.title %></a>
+  <span class="article-meta"><% if (item.outlet && item.outlet !== "The Observer") { %><em><%- item.outlet %></em>, <% } %><%- item.date %><% if (item.note) { %> · <%= item.note %><% } %></span>
+</li>
+<% } %>
+<% if (lastYear !== null) { %></ul><% } %>
+</div>
+```

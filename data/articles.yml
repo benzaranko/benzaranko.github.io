@@ -18,6 +18,7 @@
   date: 2026-12-17
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "How is the AI arms race affecting young jobseekers? Just ask a reindeer"
   path: https://observer.co.uk/news/business/article/how-is-the-ai-arms-race-affecting-young-jobseekers-just-ask-a-reindeer
@@ -30,42 +31,49 @@
   date: 2026-11-22
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "Welfare change lifts 300,000 children out of poverty"
   path: https://observer.co.uk/news/business/article/welfare-change-lifts-thousands-of-children-out-of-poverty
   date: 2026-11-20
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "The moral of the Milburn review? Young people deserve a £6bn gamble"
   path: https://observer.co.uk/news/national/article/the-moral-of-the-milburn-review-young-people-deserve-a-6bn-gamble
   date: 2026-11-17
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "Brutal day for the stock markets after threat of AI regulation sparks tech sell-off"
   path: https://observer.co.uk/news/business/article/brutal-day-for-the-stock-markets-after-threat-of-ai-regulation-sparks-tech-sell-off
   date: 2026-11-07
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "UK interest rate rise could be first of many unless Trump ends Iran war"
   path: https://observer.co.uk/news/capital/article/uk-interest-rate-rise-could-be-first-of-many-unless-trump-ends-iran-war
   date: 2026-11-06
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "Can Labour finally break gas’s grip on your bills?"
   path: https://observer.co.uk/news/business/article/can-labour-finally-break-gass-grip-on-your-bills
   date: 2026-11-03
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "Missing out on the £100 energy giveaway? Cutting bills wasn’t really the point"
   path: https://observer.co.uk/news/business/article/missing-out-on-the-100-energy-giveaway-cutting-bills-wasnt-really-the-point
   date: 2026-10-31
   outlet: "The Observer"
   favourite: false
+  hidden: true
 
 - title: "The institutions that will be at the heart of Healey’s first budget"
   path: https://observer.co.uk/news/capital/article/the-institutions-that-will-be-at-the-heart-of-healeys-first-budget

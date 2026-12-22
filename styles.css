@@ -54,8 +54,7 @@ a, p, li { overflow-wrap: anywhere; }
   .home-grid { grid-template-columns: 300px minmax(0, 1fr); column-gap: 2.5rem; align-items: start; }
 }
 .home-headshot { width: 100%; max-width: 300px; height: auto; display: block; border-radius: 4px; }
-.home-bio h1 { margin-bottom: 0.1em; }
-.home-tagline { display: block; color: var(--bz-muted); font-size: 1.05rem; margin-bottom: 1rem; }
+.home-bio h1 { margin-bottom: 0.5em; }
 .home-contact { color: var(--bz-muted); }
 .more-link { font-weight: 500; }
 

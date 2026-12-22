@@ -32,9 +32,10 @@ Previously, I spent nine years at the [Institute for Fiscal Studies](https://ifs
 
 I hold undergraduate and master's degrees in economics from the University of Oxford and University College London.
 
-::: {.cta-row}
-[Speaking & broadcast](speaking.qmd){.btn .btn-primary}
-[Get my newsletter]({{< var newsletter-url >}}){.btn .btn-outline-secondary target="_blank"}
+::: {.newsletter-cta}
+[Sign up to my newsletter →]({{< var newsletter-url >}}){.btn .btn-primary .btn-lg target="_blank"}
+
+[*{{< var newsletter-name >}}*: tick the box next to it on the Observer newsletters page.]{.newsletter-cta-note}
 :::
 
 ::: {.home-contact}

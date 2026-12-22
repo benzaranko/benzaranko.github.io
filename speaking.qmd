@@ -9,7 +9,6 @@ I'm an economist and journalist who explains the economy to people who aren't ec
 
 ::: {.cta-row}
 [Speaking enquiries](mailto:{{< var email >}}?subject=Speaking%20enquiry){.btn .btn-primary}
-[Download bio & photo](#bio-and-photo){.btn .btn-outline-secondary}
 :::
 
 ## Bio and photo {#bio-and-photo}

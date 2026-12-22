@@ -4,12 +4,21 @@ description: "Book Ben Zaranko, economist and Economics Editor at The Observer, 
 ---
 
 ::: {.lead}
-I'm an economist and journalist who explains the economy to people who aren't economists, but who can also get into the weeds with the professionals. I speak at conferences, events and private briefings, chair panels, and have extensive broadcast and podcast experience. 
+I can explain the economy to people who aren't economists, and also get into the weeds with the professionals. I speak at conferences, events and private briefings, chair panels, and have extensive broadcast and podcast experience. 
 :::
 
 ::: {.cta-row}
 [Speaking enquiries](mailto:{{< var email >}}?subject=Speaking%20enquiry){.btn .btn-primary}
 :::
+
+## Topics
+
+- **Public finances**: fiscal rules, budgets, and the national debt. Watch me [present the IFS "fiscal traffic lights" proposal](https://www.youtube.com/watch?v=l_quJWjDc1E){target="_blank"} at the Royal Society.
+- **Tax**: what to tax and how. Listen to the IFS podcast series on how to fix [income tax](https://ifs.org.uk/articles/how-fix-income-tax){target="_blank"}, [wealth taxes](https://ifs.org.uk/articles/how-fix-wealth-taxes){target="_blank"}, [property taxes](https://ifs.org.uk/articles/how-fix-property-taxes){target="_blank"} and [VAT](https://ifs.org.uk/articles/how-fix-vat){target="_blank"}.
+- **The labour market**: jobs, pay, and young people's first steps into work. 
+- **Productivity**: in the NHS, public services and the wider economy. Listen to me on BBC Radio 4's *More or Less* discussing [NHS productivity](https://www.bbc.co.uk/sounds/play/m002phn1){target="_blank"} and [Baumol's cost disease](https://www.bbc.co.uk/programmes/p0jr54c5){target="_blank"}.
+- **The economics of AI**: the winners and losers, what it means for jobs, and what we know so far. Read my articles on the [impact of AI on the hiring market](https://observer.co.uk/news/business/article/now-everyones-cover-letter-is-ai-honed-employers-are-digging-deeper){target="_blank"}, [the ways in which AI resembles a negative supply shock](https://observer.co.uk/news/business/article/how-is-the-ai-arms-race-affecting-young-jobseekers-just-ask-a-reindeer){target="_blank"}, and [which jobs are likely to be AI-proof](https://observer.co.uk/news/business/article/future-jobs-ai-wont-replace-messy-roles-or-the-human-touch){target="_blank"}.
+- **Lots more**: if it's economics, [get in touch](mailto:{{< var email >}}?subject=Speaking%20enquiry).
 
 ## Bio and photo {#bio-and-photo}
 

@@ -84,7 +84,29 @@ def describe(url: str) -> dict:
     title = re.sub(r"\s*[|\-–—]\s*(The Observer|Observer)\s*$", "", title)
     date = meta(page, "article:published_time", "datePublished", "pubdate", "date") or jsonld_date(page)
     date = date[:10] if date and re.match(r"\d{4}-\d{2}-\d{2}", date) else None
-    return {"title": title, "path": canonical(url), "date": date, "outlet": outlet_for(url)}
+    return {"title": title, "path": canonical(url), "date": date, "outlet": outlet_for(url),
+            "byline": has_byline(page)}
+
+
+AUTHOR_NAME = "Zaranko"
+
+
+def has_byline(page: str) -> bool:
+    """True if the page names Ben as an author.
+
+    Looks at the author meta tags and the structured data first; if the page
+    has neither, falls back to whether the name appears on the page at all.
+    Site-wide pages linked from the author page (editorial guidelines, etc.)
+    fail this check.
+    """
+    authors = [meta(page, "author", "article:author", "sailthru.author", "parsely-author") or ""]
+    for block in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page, re.S | re.I):
+        m = re.search(r'"author"\s*:\s*(\{.*?\}|\[.*?\])', block, re.S)
+        if m:
+            authors.append(m.group(1))
+    if any(a.strip() for a in authors):
+        return any(AUTHOR_NAME.lower() in a.lower() for a in authors)
+    return AUTHOR_NAME.lower() in page.lower()
 
 
 def to_yaml(a: dict) -> str:
@@ -144,6 +166,9 @@ def main(argv: list) -> int:
             e = describe(u)
         except Exception as exc:  # keep going if one page fails
             print(f"  could not read {u}: {exc}")
+            continue
+        if argv[1] == "discover" and not e["byline"]:
+            print(f"  skipped (not by Ben): {e['title']}")
             continue
         print(f"  NEW {e['date'] or '????-??-??'}  {e['title']}")
         entries.append(e)

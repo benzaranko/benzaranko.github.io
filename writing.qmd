@@ -29,7 +29,7 @@ listing:
     date-format: "MMMM YYYY"
 ---
 
-I'm Economics Editor at *The Observer*. My pieces there are behind a paywall; the [full list is on the Observer website](https://observer.co.uk/contributor/ben-zaranko){target="_blank"}.
+I'm Economics Editor at The Observer. My pieces there are behind a paywall; the [full list is on the Observer website](https://observer.co.uk/contributor/ben-zaranko){target="_blank"}.
 
 {{< include _newsletter.qmd >}}
 

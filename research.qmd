@@ -5,7 +5,7 @@ aliases:
   - ifs-highlights.html
 ---
 
-Research highlights from my nine years (2017–2026) at the [Institute for Fiscal Studies](https://ifs.org.uk/){target="_blank"}, where I led the Institute's work on fiscal policy and the public finances, plus my academic publications. My full publication record is on [Google Scholar](https://scholar.google.com/citations?user=JalUHmkAAAAJ&hl=en){target="_blank"}.
+Research highlights from my nine years (2017–2026) at the [Institute for Fiscal Studies](https://ifs.org.uk/){target="_blank"}, where I led the Institute's work on fiscal policy and the public finances, plus my academic publications. My full academic publication record is on [Google Scholar](https://scholar.google.com/citations?user=JalUHmkAAAAJ&hl=en){target="_blank"}.
 
 ## Fiscal traffic lights
 

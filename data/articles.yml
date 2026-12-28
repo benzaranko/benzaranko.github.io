@@ -18,7 +18,6 @@
   date: 2026-12-20
   outlet: "The Observer"
   favourite: false
-  hidden: true
 
 - title: "Ignore your Fobo and impress friends with the best business words of the year"
   path: https://observer.co.uk/news/business/article/ignore-your-fobo-and-impress-friends-with-the-best-business-words-of-the-year

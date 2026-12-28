@@ -18,14 +18,13 @@
   date: 2026-12-20
   outlet: "The Observer"
   favourite: false
-  hidden: false
+  hidden: true
 
 - title: "Ignore your Fobo and impress friends with the best business words of the year"
   path: https://observer.co.uk/news/business/article/ignore-your-fobo-and-impress-friends-with-the-best-business-words-of-the-year
   date: 2026-12-19
   outlet: "The Observer"
   favourite: false
-  hidden: false
 
 - title: "Bank of England surprises financial markets by holding rates steady"
   path: https://observer.co.uk/news/business/article/bank-of-england-surprises-financial-markets-by-holding-rates-steady

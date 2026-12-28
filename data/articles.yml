@@ -18,21 +18,21 @@
   date: 2026-12-20
   outlet: "The Observer"
   favourite: false
-  hidden: true
+  hidden: false
 
 - title: "Ignore your Fobo and impress friends with the best business words of the year"
   path: https://observer.co.uk/news/business/article/ignore-your-fobo-and-impress-friends-with-the-best-business-words-of-the-year
   date: 2026-12-19
   outlet: "The Observer"
   favourite: false
-  hidden: true
+  hidden: false
 
 - title: "Bank of England surprises financial markets by holding rates steady"
   path: https://observer.co.uk/news/business/article/bank-of-england-surprises-financial-markets-by-holding-rates-steady
   date: 2026-12-17
   outlet: "The Observer"
   favourite: false
-  hidden: true
+  hidden: false
 
 - title: "How is the AI arms race affecting young jobseekers? Just ask a reindeer"
   path: https://observer.co.uk/news/business/article/how-is-the-ai-arms-race-affecting-young-jobseekers-just-ask-a-reindeer

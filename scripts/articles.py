@@ -2,8 +2,16 @@
 """Keep data/articles.yml up to date without typing entries out by hand.
 
   python3 scripts/articles.py add <url> [<url> ...]   add specific pieces
-  python3 scripts/articles.py discover [--dry-run]    find new pieces on the
-                                                       Observer author page
+  python3 scripts/articles.py discover [--dry-run] [--summary FILE]
+                                                     find new pieces on the
+                                                     Observer author page
+  python3 scripts/articles.py apply-choices EVENT_JSON
+                                                     (used by GitHub) apply the
+                                                     ticks in the review PR
+
+Pieces found by `discover` start as `hidden: true`. In the weekly pull
+request you tick the ones to show (and any to feature); a GitHub job then
+runs `apply-choices` to update data/articles.yml to match.
 
 Each new entry's title and date come from the article's own page (its
 og:title / published-date tags). New entries go at the top of the file.
@@ -113,10 +121,12 @@ def to_yaml(a: dict) -> str:
     lines = [
         f"- title: {json.dumps(a['title'], ensure_ascii=False)}",
         f"  path: {a['path']}",
-        f"  date: {a['date'] or 'YYYY-MM-DD  # TODO: could not find a date, please fill in'}",
+        f"  date: {a['date'] or __import__('datetime').date.today().isoformat() + '  # date not found on the page: please check'}",
         f"  outlet: {json.dumps(a['outlet'], ensure_ascii=False)}",
         "  favourite: false",
     ]
+    if a.get("hidden"):
+        lines.append("  hidden: true")
     return "\n".join(lines)
 
 
@@ -126,6 +136,84 @@ def insert(entries: list) -> None:
     head, body = (text[: i + 1], text[i + 1 :]) if i >= 0 else (text, "")
     new = "\n\n".join(to_yaml(e) for e in sorted(entries, key=lambda e: e["date"] or "", reverse=True))
     DATA.write_text(head + new + "\n\n" + body, encoding="utf-8")
+
+
+KEEP_MARK = "<!-- section:show -->"
+FAV_MARK = "<!-- section:favourite -->"
+
+
+def pretty_date(d) -> str:
+    try:
+        y, m, day = (int(x) for x in str(d).split("-"))
+        return f"{day} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1]} {y}"
+    except Exception:
+        return "date unknown"
+
+
+def checklist(entries: list) -> str:
+    """Pull request description: one tick box per new piece, twice over."""
+    def item(e):
+        title = e["title"].replace("[", "(").replace("]", ")")
+        return f"- [ ] {title} ({pretty_date(e['date'])}, [read]({e['path']})) <!-- id:{e['path']} -->"
+    lines = [
+        f"The weekly check found {len(entries)} new piece(s) on the Observer author page.",
+        "",
+        "**Tick the pieces to show on the site.** Anything left unticked stays hidden "
+        "(and won't be suggested again).",
+        "",
+        KEEP_MARK,
+        *[item(e) for e in entries],
+        "",
+        "**Also feature as a favourite?** (optional)",
+        "",
+        FAV_MARK,
+        *[item(e) for e in entries],
+        "",
+        "---",
+        "After ticking, wait for the **\u201cChoices saved\u201d** comment (about 30 seconds), "
+        "then merge. Merging publishes the site.",
+        "",
+        "If this isn't merged before next Monday, it will be rebuilt and your ticks reset.",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def parse_choices(body: str):
+    """Return {url: (show, favourite)} from a ticked checklist."""
+    section, show, fav = None, {}, {}
+    for line in (body or "").replace("\r\n", "\n").split("\n"):
+        if KEEP_MARK in line:
+            section = show
+        elif FAV_MARK in line:
+            section = fav
+        m = re.match(r"\s*[-*]\s+\[([ xX])\].*<!--\s*id:(\S+?)\s*-->", line)
+        if m and section is not None:
+            section[canonical(m.group(2))] = m.group(1).lower() == "x"
+    urls = set(show) | set(fav)
+    return {u: (show.get(u, False) or fav.get(u, False), fav.get(u, False)) for u in urls}
+
+
+def apply_choices(choices: dict) -> list:
+    """Set hidden/favourite on the listed entries. Returns a summary per entry."""
+    text = DATA.read_text(encoding="utf-8")
+    i = text.find("\n- title:")
+    head, body = text[: i + 1], text[i + 1 :]
+    blocks = body.split("\n\n")
+    done = []
+    for n, b in enumerate(blocks):
+        m = re.search(r"^\s+path:\s*(\S+)", b, re.M)
+        if not m or canonical(m.group(1)) not in choices:
+            continue
+        show, fav = choices[canonical(m.group(1))]
+        lines = [l for l in b.rstrip("\n").split("\n") if not re.match(r"\s+(hidden|favourite):", l)]
+        lines.append(f"  favourite: {'true' if fav else 'false'}")
+        if not show:
+            lines.append("  hidden: true")
+        blocks[n] = "\n".join(lines) + ("\n" if b.endswith("\n") else "")
+        t = re.search(r'^- title:\s*"?(.*?)"?\s*$', b, re.M)
+        done.append((t.group(1) if t else m.group(1), show, fav))
+    DATA.write_text(head + "\n\n".join(blocks), encoding="utf-8")
+    return done
 
 
 def discover_links() -> list:
@@ -139,9 +227,19 @@ def discover_links() -> list:
 
 
 def main(argv: list) -> int:
-    if len(argv) < 2 or argv[1] not in {"add", "discover"}:
+    if len(argv) < 2 or argv[1] not in {"add", "discover", "apply-choices"}:
         print(__doc__)
         return 2
+    if argv[1] == "apply-choices":
+        event = json.loads(Path(argv[2]).read_text(encoding="utf-8"))
+        choices = parse_choices((event.get("pull_request") or {}).get("body") or "")
+        if not choices:
+            print("No tick boxes found in the pull request description.")
+            return 0
+        for title, show, fav in apply_choices(choices):
+            print(f"  {'SHOW' if show else 'hide'}{' + favourite' if fav else ''}: {title}")
+        return 0
+    summary = argv[argv.index("--summary") + 1] if "--summary" in argv else None
     have = known_urls()
     if argv[1] == "add":
         urls = [canonical(u) for u in argv[2:]]
@@ -171,12 +269,15 @@ def main(argv: list) -> int:
             print(f"  skipped (not by Ben): {e['title']}")
             continue
         print(f"  NEW {e['date'] or '????-??-??'}  {e['title']}")
+        e["hidden"] = argv[1] == "discover"  # discovered pieces wait for a tick
         entries.append(e)
     if entries and not dry:
         insert(entries)
         print(f"Added {len(entries)} piece(s) to {DATA.relative_to(ROOT)}")
     elif not entries:
         print("Nothing new.")
+    if summary:
+        Path(summary).write_text(checklist(entries) if entries else "Nothing new.\n", encoding="utf-8")
     return 0
 
 

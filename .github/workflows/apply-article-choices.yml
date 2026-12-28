@@ -1,0 +1,61 @@
+name: Apply article choices
+
+# When the tick boxes in the "New articles to review" pull request change,
+# update data/articles.yml on that pull request to match, then comment
+# "Choices saved" so you know it's safe to merge.
+
+on:
+  pull_request:
+    types: [edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: apply-article-choices-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  apply:
+    if: github.event.pull_request.head.ref == 'new-articles'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: new-articles
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Apply ticks
+        id: apply
+        run: |
+          python3 scripts/articles.py apply-choices "$GITHUB_EVENT_PATH" | tee "$RUNNER_TEMP/applied.txt"
+
+      - name: Save to the pull request
+        run: |
+          if git diff --quiet; then
+            echo "No change to save."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Apply article choices"
+            git push origin HEAD:new-articles
+          fi
+
+      - name: Comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          {
+            echo "✅ **Choices saved.** Ready to merge."
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/applied.txt"
+            echo '```'
+          } > "$RUNNER_TEMP/comment.md"
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --edit-last --body-file "$RUNNER_TEMP/comment.md" \
+            || gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"

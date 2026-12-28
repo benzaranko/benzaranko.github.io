@@ -1,0 +1,23 @@
+# Settings for the monthly link check (.github/workflows/check-links.yml).
+
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+max_concurrency = 8
+
+# Look like an ordinary browser: some sites reject unknown clients outright.
+user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+# Only report links that are really gone (404 not found, 410 gone, dead
+# domains). Paywalled and bot-shy sites (FT, Times, Bloomberg, LinkedIn,
+# X...) often answer automated checks with 401/403/429/999 even though
+# the link works fine in a browser, so those count as OK.
+accept = ["200..=299", "401", "403", "429", "999"]
+
+exclude = [
+  # Font server addresses used for preloading; their bare URLs always 404.
+  "^https://fonts\\.googleapis\\.com/?$",
+  "^https://fonts\\.gstatic\\.com/?$",
+]
+
+include_mail = false
